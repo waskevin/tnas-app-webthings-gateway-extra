@@ -1,0 +1,8 @@
+services:
+  app:
+    image: webthingsio/gateway:2.1.0
+    ports:
+      - "8080"
+    volumes:
+      - ./app-data:/home/node/.webthings
+    restart: unless-stopped
